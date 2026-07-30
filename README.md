@@ -1,16 +1,35 @@
-## Hi there 👋
+# ¡Hola! 👋 Soy David Díaz
 
-<!--
-**Deividdis/Deividdis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)
 
-Here are some ideas to get you started:
+Actualmente busco mi primera oportunidad profesional como **Desarrollador Java Junior**, **Técnico de Sistemas** o **Help Desk**, con interés en seguir aprendiendo y creciendo en el sector IT.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 💻 Tecnologías
+
+- Java
+- SQL
+- JavaScript
+- HTML
+- Docker
+- Git
+- GitLab
+- Linux
+- Visual Studio Code
+- Apache NetBeans
+
+---
+
+## 🚀 Actualmente
+
+- 📚 Mejorando mis conocimientos de Java.
+- 💻 Publicando proyectos personales en GitHub.
+- 🌱 Aprendiendo buenas prácticas de desarrollo.
+
+---
+
+## 📫 Contacto
+
+- 💼 LinkedIn: https://linkedin.com/in/daviddsdev
+- 📧 david85.job@gmail.com
